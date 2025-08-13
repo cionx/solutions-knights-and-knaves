@@ -1,5 +1,5 @@
-knight_or_knave A
-· have hh := knight_said hAKn h
+knight_or_knave A with hA hA
+· have hh := knight_said hAKn hA
   contradiction
-· have hh := knave_said hAKn h
+· have hh := knave_said hAKn hA
   contradiction
